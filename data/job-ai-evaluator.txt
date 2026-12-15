@@ -1,0 +1,27 @@
+AI Linguistic Quality Evaluator, Tamil and English (sample advert, made up)
+
+We are hiring a bilingual evaluator to review AI responses in Tamil and
+English. You will score model outputs against a rubric, flag errors,
+and write short explanations of what went wrong. The work is remote and
+the hours are flexible.
+
+What you will do:
+- Evaluate AI responses for accuracy, tone and cultural fit
+- Apply scoring rubrics consistently across large batches
+- Fact checking of claims in model answers
+- Annotation of errors, with clear written explanations
+- Prompt writing for test cases that probe weak spots
+- Translation checks between Tamil and English
+
+Requirements:
+- Native Tamil and fluent English, bilingual reading and writing
+- Experience with AI evaluation, annotation or quality assurance
+- Comfortable following detailed guidelines exactly
+- Strong attention to detail, because small errors matter here
+- Clear written communication, in both languages
+- Basic spreadsheet skills in Excel or Google Sheets
+
+Nice to have:
+- Translation or transcription experience
+- Teaching or tutoring experience
+- Familiarity with large language models and how they fail

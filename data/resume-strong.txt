@@ -1,0 +1,49 @@
+Sample Candidate (fictional resume, made up for this demo)
+Singapore | sample.candidate@example.com | +65 9000 0000
+LinkedIn: https://www.linkedin.com/in/sample-candidate
+
+Summary
+Bilingual Tamil and English evaluator with 3 years of AI evaluation and
+annotation work, plus a quantity surveying background. I score model
+responses against rubrics, write clear explanations, and keep quality
+high across large batches.
+
+Experience
+AI Evaluator, freelance, 2023 to present
+- Evaluated 12000 AI responses in Tamil and English against scoring rubrics
+- Flagged accuracy and tone errors, with fact checking on 3000 claims
+- Wrote prompt writing test cases covering 40 weak spots in large language models
+- Kept agreement with reviewers at 94% across 6 quality assurance audits
+- Followed detailed guidelines exactly, updating 2 style guides when rules changed
+
+Assistant Quantity Surveyor, sample contractor, 2021 to 2023
+- Prepared bills of quantities for 4 residential blocks, 2400 items priced
+- Completed quantity takeoff and cost estimation for 9 tender submissions
+- Tracked 35 variation orders worth SGD 480000 against the contract sum
+- Built Excel automation that cut pricing checks from 3 hours to 40 minutes
+
+Skills
+Tamil, English, bilingual evaluation, annotation, rubric scoring,
+fact checking, translation, transcription, Excel, Google Sheets,
+Python, attention to detail, written communication
+
+Education
+Diploma in Quantity Surveying, sample polytechnic, 2021
+
+Languages
+Tamil native, English fluent
+
+Projects
+- Built a small Python checker that compares a resume against a job
+  advert and lists the missing keywords, with 60 automated tests
+- Automated monthly cost reports for a construction team, saving about
+  5 hours of manual spreadsheet work every month
+
+Certifications
+- Sample certificate in data analytics, 2024
+- Sample certificate in project management basics, 2023
+
+I am available immediately for remote work, and I am happy to complete a
+paid trial task so the quality of the work can be judged directly. My
+references are available on request, and my full work samples can be
+shared where client confidentiality allows it.
