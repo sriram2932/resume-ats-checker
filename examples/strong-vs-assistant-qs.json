@@ -1,0 +1,278 @@
+{
+  "score": 72.2,
+  "verdict": "decent match, some gaps worth closing",
+  "points": {
+    "keywords": 32.3,
+    "sections": 15.0,
+    "evidence": 14.9,
+    "basics": 10.0
+  },
+  "keyword_coverage": 0.538,
+  "keywords": [
+    {
+      "term": "quantity surveying",
+      "weight": 5.0,
+      "job_count": 4,
+      "resume_count": 3,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "quantity surveying"
+    },
+    {
+      "term": "subcontractor",
+      "weight": 5.0,
+      "job_count": 3,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "tender",
+      "weight": 5.0,
+      "job_count": 3,
+      "resume_count": 1,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "tender"
+    },
+    {
+      "term": "attention to detail",
+      "weight": 4.0,
+      "job_count": 1,
+      "resume_count": 1,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "attention to detail"
+    },
+    {
+      "term": "communication",
+      "weight": 4.0,
+      "job_count": 1,
+      "resume_count": 1,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "communication"
+    },
+    {
+      "term": "construction",
+      "weight": 4.0,
+      "job_count": 1,
+      "resume_count": 1,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "construction"
+    },
+    {
+      "term": "costx",
+      "weight": 4.0,
+      "job_count": 1,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "cubicost",
+      "weight": 4.0,
+      "job_count": 1,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "excel",
+      "weight": 4.0,
+      "job_count": 1,
+      "resume_count": 2,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "excel"
+    },
+    {
+      "term": "final account",
+      "weight": 3.58,
+      "job_count": 2,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "forecasting",
+      "weight": 3.58,
+      "job_count": 2,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "progress claim",
+      "weight": 3.58,
+      "job_count": 2,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "quantity takeoff",
+      "weight": 3.58,
+      "job_count": 2,
+      "resume_count": 2,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "quantity takeoff"
+    },
+    {
+      "term": "variation order",
+      "weight": 3.58,
+      "job_count": 2,
+      "resume_count": 2,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "variation order"
+    },
+    {
+      "term": "autocad",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "automation",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 3,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "automated"
+    },
+    {
+      "term": "bill of quantities",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 1,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "bills of quantities"
+    },
+    {
+      "term": "bim",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "cashflow",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "contract administration",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    },
+    {
+      "term": "cost estimation",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 1,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "cost estimation"
+    },
+    {
+      "term": "python",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 2,
+      "present": true,
+      "source": "known skill",
+      "matched_as": "python"
+    },
+    {
+      "term": "retention",
+      "weight": 3.0,
+      "job_count": 1,
+      "resume_count": 0,
+      "present": false,
+      "source": "known skill",
+      "matched_as": ""
+    }
+  ],
+  "missing_keywords": [
+    "subcontractor",
+    "costx",
+    "cubicost",
+    "final account",
+    "forecasting",
+    "progress claim",
+    "autocad",
+    "bim",
+    "cashflow",
+    "contract administration",
+    "retention"
+  ],
+  "sections_found": [
+    "summary",
+    "experience",
+    "skills",
+    "education",
+    "languages",
+    "projects",
+    "certifications"
+  ],
+  "sections_missing": [],
+  "checks": [
+    {
+      "name": "email address",
+      "passed": true,
+      "detail": "found"
+    },
+    {
+      "name": "phone number",
+      "passed": true,
+      "detail": "found"
+    },
+    {
+      "name": "profile link",
+      "passed": true,
+      "detail": "found"
+    },
+    {
+      "name": "length",
+      "passed": true,
+      "detail": "306 words, a good length"
+    },
+    {
+      "name": "plain formatting",
+      "passed": true,
+      "detail": "nothing that usually breaks parsers"
+    }
+  ],
+  "suggestions": [
+    "The advert asks for these and the resume never says them: subcontractor, costx, cubicost, final account, forecasting, progress claim. Add the ones that are true of you, in the words the advert uses. Leave out anything you cannot back up in an interview.",
+    "Start more bullets with a verb that shows the work: built, priced, reduced, reviewed. It reads as evidence, not duties."
+  ],
+  "resume_words": 306,
+  "job_words": 138,
+  "bullets": 13,
+  "quantified_bullets": 11
+}

@@ -1,0 +1,57 @@
+Resume check: resume-weak.txt against job-ai-evaluator.txt
+==========================================================
+
+Score: 2.5 / 100 (weak match, rethink whether this role fits before applying)
+
+  Keywords   ------------------------   0.0 / 60
+  Sections   ------------------------   0.0 / 15
+  Evidence   ------------------------   0.0 / 15
+  Basics     ######------------------   2.5 / 10
+
+Keyword coverage: 0 of 20 terms, 0% by weight. Resume 172 words, advert 167 words.
+
+Missing keywords, most important first:
+  - english (weight 5.0, advert says it 4 times, known skill)
+  - rubric (weight 5.0, advert says it 4 times, known skill)
+  - tamil (weight 5.0, advert says it 4 times, known skill)
+  - annotation (weight 4.6, advert says it 2 times, known skill)
+  - bilingual (weight 4.6, advert says it 2 times, known skill)
+  - fact checking (weight 4.6, advert says it 2 times, known skill)
+  - guidelines (weight 4.6, advert says it 2 times, known skill)
+  - translation (weight 4.6, advert says it 2 times, known skill)
+  - ai evaluation (weight 4.0, advert says it 1 time, known skill)
+  - attention to detail (weight 4.0, advert says it 1 time, known skill)
+  - communication (weight 4.0, advert says it 1 time, known skill)
+  - excel (weight 4.0, advert says it 1 time, known skill)
+  - google sheets (weight 4.0, advert says it 1 time, known skill)
+  - prompt writing (weight 4.0, advert says it 1 time, known skill)
+  - quality assurance (weight 4.0, advert says it 1 time, known skill)
+  - testing (weight 4.0, advert says it 1 time, known skill)
+  - large language models (weight 3.6, advert says it 2 times, known skill)
+  - tutoring (weight 3.6, advert says it 2 times, known skill)
+  - transcription (weight 3.0, advert says it 1 time, known skill)
+  - error (weight 2.8, advert says it 3 times, from the advert)
+
+Sections found: none
+Sections missing: summary, experience, skills, education
+Bullets: 0, with numbers: 0
+
+Basics:
+  [fix] email address: no email address found
+  [fix] phone number: no phone number found
+  [fix] profile link: no LinkedIn or portfolio link found
+  [fix] length: 172 words, well outside the usual 300 to 1000
+  [ok ] plain formatting: nothing that usually breaks parsers
+
+What to do next:
+  1. The advert asks for these and the resume never says them: english, rubric, tamil, annotation, bilingual, fact checking. Add the ones that are true of you, in the words the advert uses. Leave out anything you cannot back up in an interview.
+  2. No summary heading a parser can find. Add a plain heading that says Summary.
+  3. No experience heading a parser can find. Add a plain heading that says Experience.
+  4. No skills heading a parser can find. Add a plain heading that says Skills.
+  5. No education heading a parser can find. Add a plain heading that says Education.
+  6. No bullet points found. Bullets under each role are easier for both parsers and people to scan than paragraphs.
+  7. Missing email address: no email address found.
+  8. Missing phone number: no phone number found.
+  9. Missing profile link: no LinkedIn or portfolio link found.
+
+Honest note: no real tracking system publishes its scoring. This score is a transparent stand-in for spotting gaps, not a promise about any one system.
